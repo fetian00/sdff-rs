@@ -1,0 +1,13 @@
+[package]
+name = "sdff-cli"
+version.workspace = true
+edition.workspace = true
+description = "SUPCON DCS 工具集 Rust 命令行版：一个可执行文件覆盖 快速解析/模板处理/线段修改/字体修改/位号提取/3IN1 的核心功能"
+
+[[bin]]
+name = "sdff-cli"
+path = "src/main.rs"
+
+[dependencies]
+sdff = { path = "../sdff" }
+sdfx = { path = "../sdfx" }

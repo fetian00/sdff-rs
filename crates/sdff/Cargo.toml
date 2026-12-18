@@ -1,0 +1,9 @@
+[package]
+name = "sdff"
+version.workspace = true
+edition.workspace = true
+description = "SDFF (.pic/.template) DCS 流程图二进制格式核心库：容器解析 / 写回 / 图元树 / SVG 渲染 / 语义编辑"
+
+[dependencies]
+flate2 = "1"
+encoding_rs = "0.8"

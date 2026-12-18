@@ -1,0 +1,9 @@
+[package]
+name = "sdfx"
+version.workspace = true
+edition.workspace = true
+description = "SDFF → XML / JSON 精确导出（复刻 SDFF2XMLD.exe 输出），独立于 sdff 解析模型"
+
+[dependencies]
+flate2 = "1"
+encoding_rs = "0.8"
